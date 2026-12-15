@@ -16,9 +16,9 @@ WorkBuddy、Qoder、Devin、ZCode、DeepSeek Harness 全覆盖，开关即破甲
 
 ## 下载地址
 
-QQ群：231455898
+QQ群：584837994
 
-点击链接加入群聊【甲破群】：https://qm.qq.com/q/h1FawyCFr2
+点击链接加入群聊【甲破群】：https://qm.qq.com/q/J1ulOwCI44
 
 ## 有几个傻子偷我下面的图，如果发现类似都别信
 
